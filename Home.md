@@ -1,0 +1,3 @@
+# Anunbis
+
+Um dos fatores que definem o sucesso acadêmico de um estudante da Universidade de Brasília são seus professores, pois, dependendo deles, o aluno terá uma experiência diferente em relação à disciplina. Alguns professores cobram mais e outros menos, de fato o aprendizado de um estudante não depende apenas dele mesmo e sim de um conjunto de aspectos incluindo o seu professor. Sendo a finalidade desse projeto, disponibilizar uma forma confiável dos estudantes escolherem seus próprios professores.
